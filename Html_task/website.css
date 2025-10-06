@@ -1,0 +1,39 @@
+.section{
+    background-color: bisque;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 30px;
+}
+.head h1 {
+    color: red;
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 20px;
+    font-style: italic;
+    font-weight: bolder;
+
+}
+.head h2{
+    color: brown;
+    font-style: italic;
+    font-weight: bold;
+}
+.head p {
+    color: black;
+    font-weight: bolder;
+    
+}
+.middle ul {
+    background-color: aliceblue;
+    color: brown;
+    font-style: italic;
+    font-weight: bolder;
+}
+.middle ol {
+    background-color: cornsilk;
+    color: brown;
+    font-weight: bold;
+    font-style: italic;
+
+}
+
